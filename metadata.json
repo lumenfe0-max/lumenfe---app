@@ -1,0 +1,6 @@
+{
+  "name": "Santuário",
+  "description": "Um santuário digital premium para sua fé: devocionais diários, hábitos espirituais, diário de orações offline-first e aconselhamento teológico inteligente.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
